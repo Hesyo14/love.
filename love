@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>سؤال مهم ❤️</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #ffe6f0;
+    text-align: center;
+    padding-top: 100px;
+  }
+  h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+  button {
+    font-size: 20px;
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  #yes {
+    background-color: #ff4d88;
+    color: white;
+  }
+  #no {
+    background-color: #ccc;
+    position: absolute;
+  }
+</style>
+</head>
+
+<body>
+  <h1>بتحبيني؟ ❤️</h1>
+
+  <button id="yes" onclick="love()">أيوه</button>
+  <button id="no" onmouseover="moveNo()">لا</button>
+
+<script>
+  function love() {
+    document.body.innerHTML =
+      "<h1>وأنا كمان بحبك ❤️😍</h1>";
+  }
+
+  function moveNo() {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 50);
+    const noBtn = document.getElementById("no");
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+  }
+</script>
+</body>
+</html>
